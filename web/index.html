@@ -258,7 +258,7 @@
     <li><a href="#taxonomia"><span class="im"><img class="dg" src="img/svg/taxonomia.svg" alt="" width="760" height="246" loading="lazy" decoding="async"></span><b>Qué define</b>Tipos, jerarquía, relaciones.</a></li>
     <li><a href="#componentes-tax"><span class="im"><img src="img/menu-taxonomia.webp" alt="" width="1457" height="261" loading="lazy" decoding="async"></span><b>Componentes</b>Categorías, tags, navegación.</a></li>
     <li><a href="#crear-tax"><span class="im"><img class="bw" src="img/cardsorting.webp" alt="" width="856" height="563" loading="lazy" decoding="async"></span><b>Cómo crearla</b>Paso a paso.</a></li>
-    <li><a href="#tags"><span class="im"><img src="img/tags.webp" alt="" width="839" height="852" loading="lazy" decoding="async"></span><b>Etiquetas (tags)</b>Clasificación más precisa.</a></li>
+    <li><a href="#comp-etiquetas"><span class="im"><img src="img/tags.webp" alt="" width="839" height="852" loading="lazy" decoding="async"></span><b>Etiquetas (tags)</b>Clasificación más precisa.</a></li>
   </ul>
 </section>
 
@@ -284,10 +284,10 @@
 <section class="s cards">
   <h3>Beneficios de una buena taxonomía</h3>
   <ol class="cardset">
-    <li><span><b>Mejor experiencia</b>El usuario encuentra rápido lo que busca, con menos fricción y frustración.</span></li>
-    <li><span><b>Anticipación</b>Si entiende cómo se relacionan las categorías, sabe dónde buscar y cómo moverse.</span></li>
-    <li><span><b>Mejor SEO</b>Los buscadores entienden y clasifican mejor el contenido.</span></li>
-    <li><span><b>Un lenguaje común</b>Alinea los términos del sitio con los del usuario.</span></li>
+    <li class="step"><span><b>Mejor experiencia</b>El usuario encuentra rápido lo que busca, con menos fricción y frustración.</span></li>
+    <li class="step"><span><b>Anticipación</b>Si entiende cómo se relacionan las categorías, sabe dónde buscar y cómo moverse.</span></li>
+    <li class="step"><span><b>Mejor SEO</b>Los buscadores entienden y clasifican mejor el contenido.</span></li>
+    <li class="step dest"><span><b>Un lenguaje común</b>Alinea los términos del sitio con los del usuario.</span></li>
   </ol>
 </section>
 
@@ -298,6 +298,88 @@
     <li><span><b>Etiquetas (tags)</b>Palabras clave que permiten una clasificación múltiple o facetada: oferta, 5G, Android.</span></li>
     <li><span><b>Sistemas de navegación</b>Menús, migas de pan y filtros que guían al usuario por la estructura.</span></li>
   </ol>
+</section>
+
+<section class="s split" id="comp-categorias">
+  <h3>Categorías y subcategorías</h3>
+  <div class="txt">
+    <p>Son divisiones lógicas y <b>jerárquicas</b> del contenido: cada categoría se abre en subcategorías más concretas.</p>
+    <ul class="dots">
+      <li>Cada contenido tiene un lugar principal dentro del árbol.</li>
+      <li>Van de lo general a lo particular.</li>
+      <li>En pantalla suelen verse como un menú desplegable o un megamenú.</li>
+    </ul>
+  </div>
+  <figure class="mock">
+    <div class="m-chrome" aria-hidden="true"><i></i><i></i><i></i><span>tienda.com</span></div>
+    <div class="m-body">
+      <div class="m-top"><b class="m-logo">tienda</b><span class="m-nav"><span class="on">Electrónica</span><span>Moda</span><span>Hogar</span><span>Deporte</span></span></div>
+      <div class="m-mega">
+        <div><b class="hl">Teléfonos móviles</b><span>Smartphones</span><span class="hl">Accesorios</span><span>Fundas</span></div>
+        <div><b>Informática</b><span>Portátiles</span><span>Tablets</span><span>Monitores</span></div>
+        <div><b>Imagen y sonido</b><span>Televisores</span><span>Auriculares</span><span>Altavoces</span></div>
+      </div>
+      <p class="m-path"><span class="m-lv">Nivel 1</span> Electrónica › <span class="m-lv">Nivel 2</span> Teléfonos móviles › <span class="m-lv">Nivel 3</span> Accesorios</p>
+    </div>
+    <figcaption>Megamenú: la categoría Electrónica se abre en subcategorías y estas en un tercer nivel.</figcaption>
+  </figure>
+</section>
+
+<section class="s split" id="comp-etiquetas">
+  <h3>Etiquetas (tags)</h3>
+  <div class="txt">
+    <p>Son palabras clave que describen un contenido.</p>
+    <p class="destaca">A diferencia de las categorías, un mismo contenido puede llevar <b>varias etiquetas</b>.</p>
+    <ul class="dots">
+      <li>La clasificación es múltiple o facetada: no forman un árbol.</li>
+      <li>Conectan contenidos de categorías distintas.</li>
+    </ul>
+  </div>
+  <figure class="mock">
+    <div class="m-chrome" aria-hidden="true"><i></i><i></i><i></i><span>tienda.com/etiquetas</span></div>
+    <div class="m-body">
+      <p class="m-label">Filtrar por etiqueta</p>
+      <div class="m-chips"><span class="chip on">oferta ✕</span><span class="chip on">5G ✕</span><span class="chip">Android</span><span class="chip">iOS</span><span class="chip">reacondicionado</span></div>
+      <p class="m-count">2 productos con <b>oferta</b> + <b>5G</b></p>
+      <div class="m-grid">
+        <div class="m-card"><span class="m-img"></span><b>Smartphone X5</b><small>Teléfonos móviles</small><span class="m-chips sm"><span class="chip on">oferta</span><span class="chip on">5G</span><span class="chip">Android</span></span></div>
+        <div class="m-card"><span class="m-img"></span><b>Router Wi-Fi 6</b><small>Informática</small><span class="m-chips sm"><span class="chip on">oferta</span><span class="chip on">5G</span></span></div>
+      </div>
+    </div>
+    <figcaption>Las etiquetas reúnen productos de categorías diferentes, un móvil y un router, que comparten las mismas palabras clave.</figcaption>
+  </figure>
+</section>
+
+<section class="s split" id="comp-navegacion">
+  <h3>Sistemas de navegación</h3>
+  <div class="txt">
+    <p>Son los elementos de la interfaz que hacen visible la taxonomía y guían al usuario por la estructura.</p>
+    <ul class="dots">
+      <li><b>Menú:</b> muestra las categorías principales.</li>
+      <li><b>Migas de pan:</b> indican dónde está el usuario y cómo volver atrás.</li>
+      <li><b>Filtros:</b> acotan los resultados usando categorías y etiquetas.</li>
+    </ul>
+  </div>
+  <figure class="mock">
+    <div class="m-chrome" aria-hidden="true"><i></i><i></i><i></i><span>tienda.com/electronica/moviles/accesorios</span></div>
+    <div class="m-body">
+      <div class="m-top m-tagged"><b class="m-logo">tienda</b><span class="m-nav"><span class="on">Electrónica</span><span>Moda</span><span>Hogar</span><span>Deporte</span></span><em class="m-note">Menú</em></div>
+      <p class="m-crumbs m-tagged"><span>Inicio</span> › <span>Electrónica</span> › <span>Teléfonos móviles</span> › <b>Accesorios</b><em class="m-note">Migas de pan</em></p>
+      <div class="m-cols">
+        <div class="m-filters m-tagged">
+          <b>Tipo</b><span class="m-check on">Cargadores</span><span class="m-check">Fundas</span><span class="m-check on">Cables</span>
+          <b>Etiquetas</b><span class="m-check">oferta</span><span class="m-check">5G</span>
+          <em class="m-note">Filtros</em>
+        </div>
+        <div class="m-grid three">
+          <div class="m-card"><span class="m-img"></span><b>Cargador USB-C</b></div>
+          <div class="m-card"><span class="m-img"></span><b>Cable 2 m</b></div>
+          <div class="m-card"><span class="m-img"></span><b>Cargador rápido</b></div>
+        </div>
+      </div>
+    </div>
+    <figcaption>Página de categoría con los tres sistemas de navegación trabajando juntos.</figcaption>
+  </figure>
 </section>
 
 <section class="s cards">
@@ -318,16 +400,6 @@
     <li><b>Nombrar</b>Con términos que informen al usuario, no solo con la jerga del negocio.</li>
     <li><b>Jerarquizar y relacionar</b>Fijar las relaciones padre-hijo y las relaciones entre categorías.</li>
   </ol>
-</section>
-
-<section class="s split" id="tags">
-  <h3>Etiquetas y navegación</h3>
-  <div class="txt">
-    <p>Las etiquetas (tags) son palabras clave que complementan a las categorías y permiten una clasificación más precisa.</p>
-    <p>En la taxonomía buscamos la precisión lógica. Cuando se muestra como navegación, agrupamos según los modelos mentales del usuario.</p>
-    <p class="note">No hay que confundir la taxonomía con el sitemap. Permite la navegación facetada: aplicar varios filtros a la vez.</p>
-  </div>
-  <figure class="fig tall"><img src="img/tags.webp" alt="Artículo de blog titulado Qué son los tags, con sus etiquetas debajo: consejos, marketing, tips y trucos, WordPress" width="839" height="852" loading="lazy" decoding="async"></figure>
 </section>
 
 <section class="s sep" id="c5" data-short="Clasificación" data-ribbon="alfabética · cronológica · temática · por tareas · por audiencia" data-num="Capítulo 4">
