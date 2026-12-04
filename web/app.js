@@ -67,7 +67,10 @@
     setCrumbs(s);
     count.textContent = `${cur + 1} / ${slides.length}`;
     if (body.classList.contains('mode-slides')) history.replaceState(null, '', '#' + (cur + 1));
+    remember();
   }
+  /* recuerda la última diapositiva vista en este navegador */
+  function remember() { try { localStorage.setItem('ai-slide', slides[cur].id); } catch (e) {} }
   function next() {
     const pending = steps(slides[cur]).find(st => !st.classList.contains('on'));
     if (pending) { markNow(pending); pending.classList.add('on'); pending.removeAttribute('aria-hidden'); live.textContent = pending.innerText.trim().replace(/\s+/g, ' '); return; }
@@ -84,7 +87,7 @@
   const io = new IntersectionObserver(entries => {
     if (!body.classList.contains('mode-read')) return;
     const vis = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-    if (vis[0]) { cur = slides.indexOf(vis[0].target); setCrumbs(slides[cur]); }
+    if (vis[0]) { cur = slides.indexOf(vis[0].target); setCrumbs(slides[cur]); remember(); }
   }, { rootMargin: '-80px 0px -55% 0px' });
   slides.forEach(s => io.observe(s));
 
@@ -151,15 +154,6 @@
   });
   document.addEventListener('fullscreenchange', () => { btnFull.textContent = document.fullscreenElement ? 'Salir de pantalla completa' : 'Pantalla completa'; });
 
-  /* ---- pausar animación (WCAG 2.2.2) ---- */
-  const btnMotion = document.getElementById('btn-motion');
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) btnMotion.hidden = true;
-  btnMotion.addEventListener('click', () => {
-    const on = document.documentElement.classList.toggle('paused');
-    btnMotion.setAttribute('aria-pressed', on);
-    btnMotion.textContent = on ? 'Reanudar animación' : 'Pausar animación';
-  });
-
   /* ---- teclado ---- */
   document.addEventListener('keydown', e => {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
@@ -195,11 +189,13 @@
   const h = location.hash.slice(1);
   if (/^\d+$/.test(h)) cur = Math.min(slides.length - 1, Math.max(0, +h - 1));
   else if (h) { const i = slides.findIndex(s => s.id === h); if (i >= 0) cur = i; }
+  let restored = false;
+  if (!h) { try { const i = slides.findIndex(s => s.id === localStorage.getItem('ai-slide')); if (i > 0) { cur = i; restored = true; } } catch (e) {} }
   let mode = params.get('modo') === 'lectura' ? 'read' : params.get('modo') === 'diapositivas' ? 'slides' : null;
   if (!mode) { try { mode = localStorage.getItem('ai-mode'); } catch (e) {} }
   if (!mode) mode = innerWidth >= 900 ? 'slides' : 'read';
-  setMode(mode, { keep: !!h });
-  if (mode === 'read' && !h) scrollTo(0, 0);
+  setMode(mode, { keep: !!h || restored });
+  if (mode === 'read' && !h && !restored) scrollTo(0, 0);
   addEventListener('hashchange', () => {
     const h = location.hash.slice(1);
     if (/^\d+$/.test(h)) goTo(Math.min(slides.length, Math.max(1, +h)) - 1);

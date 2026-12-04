@@ -627,9 +627,6 @@ img.dg{display:block;width:100%;height:auto;max-height:var(--fig-h);margin:0 aut
 .mode-slides .rows-s .tworow > div{padding:1.25cqw 1.5cqw}
 .mode-slides .rows-s .tworow dd{font-size:1.5cqw}
 
-/* pausa manual del movimiento */
-.paused .marq span,.paused .cover .band img{animation-play-state:paused !important}
-
 /* abreviaturas sin subrayado de puntos */
 abbr[title]{text-decoration:none;border-bottom:0;cursor:help}
 
