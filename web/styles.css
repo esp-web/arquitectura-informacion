@@ -64,7 +64,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pill{display:inline-flex;align-items:center;gap:.6em;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:.6em 1.4em;font-weight:500;text-decoration:none}
 .pill:hover{background:#333}
 .pill.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor} /* taste-skill-ignore: recurso de estilo1 (contorno, numeración o halo lila) */
-.tbtn.pill{padding:8px 16px}
 .count{font-variant-numeric:tabular-nums;padding:0 6px}
 
 .mode-read .bar{position:sticky;top:0;z-index:20;background:var(--bg);padding:12px max(var(--px),calc((100% - 1240px)/2 + var(--px)));font-size:15px}
@@ -82,10 +81,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mode-slides .bar > *{pointer-events:auto}
 .mode-slides .wm{font-size:calc(var(--dw)*.0115)}
 .mode-slides .tbtn{padding:.5em .9em}
-.mode-slides .tbtn.pill{padding:.5em 1.2em}
 .mode-slides.on-dark .bar{color:#fff}
 .mode-slides.on-dark .tbtn:hover{background:rgba(255,255,255,.15)}
-.mode-slides.on-dark .tbtn.pill{background:#fff;color:var(--ink)}
 .mode-slides.on-cover .crumbs{visibility:hidden}
 
 .arrows{display:none}
@@ -610,7 +607,7 @@ img.dg{display:block;width:100%;height:auto;max-height:var(--fig-h);margin:0 aut
 /* preferencias del sistema */
 @media (prefers-contrast:more),(forced-colors:active){ .mode-slides .bar,.mode-slides .arrows{opacity:1} }
 @media (forced-colors:active){
-  .lc,.pill,.tbtn.pill,.cardset li,.key,.answer,.mm-n,.mm-c,.tworow > div,.checks li,.ql li,.sub a,.menu-ex,.fig,.sui,.panel{border:2px solid CanvasText}
+  .lc,.pill,.cardset li,.key,.answer,.mm-n,.mm-c,.tworow > div,.checks li,.ql li,.sub a,.menu-ex,.fig,.sui,.panel{border:2px solid CanvasText}
   .arrows button{border:2px solid ButtonText}
 }
 
