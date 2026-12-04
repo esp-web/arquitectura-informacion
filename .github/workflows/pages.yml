@@ -25,6 +25,9 @@ jobs:
     steps:
       - name: Descargar código
         uses: actions/checkout@v7
+      # Cambia ?v=dev por el commit, para que el navegador no mezcle app.js o styles.css antiguos con el HTML nuevo
+      - name: Versionar CSS y JS
+        run: sed -i "s/?v=dev/?v=${GITHUB_SHA::7}/g" web/index.html
       - name: Configurar Pages
         uses: actions/configure-pages@v6
       - name: Subir carpeta web
