@@ -1,4 +1,4 @@
-﻿# Genera scorm/test-T3-arquitectura-informacion.xml (Moodle XML) y scorm/revision-test-T3.md
+﻿# Genera scorm/test-T3-arquitectura-informacion.xml (Moodle XML) y scorm/test-T3-revision-preguntas.md
 # a partir de preguntas.json, meta.json y cabecera.md.
 # Uso: powershell -ExecutionPolicy Bypass -File scorm\generador\generar.ps1
 # Guardar este archivo en UTF-8 con BOM (PowerShell 5.1 lee como ANSI los .ps1 sin BOM).
@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 $enc = New-Object System.Text.UTF8Encoding($false)
 $qs   = [IO.File]::ReadAllText("$Dir\preguntas.json", $enc) | ConvertFrom-Json
 $meta = [IO.File]::ReadAllText("$Dir\meta.json", $enc) | ConvertFrom-Json
-$orig = [xml][IO.File]::ReadAllText("$Repo\scorm\preguntas-2-int-graficas-top-20261210-1916.xml", $enc)
+$orig = [xml][IO.File]::ReadAllText("$Repo\scorm\banco-antiguo-T3-export-moodle.xml", $enc)
 $essayFile = ($orig.quiz.question | Where-Object { $_.type -eq 'essay' }).SelectSingleNode('questiontext/file').OuterXml
 
 $OK = [string][char]0x2714; $KO = [string][char]0x2718; $DOT = [string][char]0x00B7
@@ -128,5 +128,5 @@ foreach ($c in 'E30','RT','RA') {
 }
 $essayMd = $meta.essayText -replace '<li>', '- ' -replace '</li>', "`n" -replace '<p>|</p>', "`n" -replace '<[^>]+>', ''
 [void]$md.Append("`n## $($meta.catTitles.E)`n`n### $($meta.essayName)`n`n*Ensayo $DOT 2 puntos $DOT corrección manual $DOT reutiliza la imagen del ensayo original*`n`n$essayMd`n")
-[IO.File]::WriteAllText("$Repo\scorm\revision-test-T3.md", $md.ToString(), $enc)
+[IO.File]::WriteAllText("$Repo\scorm\test-T3-revision-preguntas.md", $md.ToString(), $enc)
 "OK"
