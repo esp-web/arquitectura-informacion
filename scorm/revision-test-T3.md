@@ -18,7 +18,7 @@ El archivo para importar es [test-T3-arquitectura-informacion.xml](test-T3-arqui
 - Todos los capítulos de la presentación tienen al menos una pregunta.
 - Las preguntas del alumnado exigen entender el concepto, no solo reconocer un nombre. En cada una se explica por qué entra.
 
-**Autoría:** las 24 preguntas del alumnado, tanto las del examen como las de la reserva, terminan con «*Pregunta propuesta por Nombre Apellido.*», así que el alumnado lo ve en el examen.
+**Autoría:** las 24 preguntas del alumnado, tanto las del examen como las de la reserva, terminan con «*Pregunta propuesta por*» y las iniciales de quien la propuso (por ejemplo, «*Pregunta propuesta por C.S.P.*»), así que el alumnado lo ve en el examen. Los nombres se han sustituido por iniciales en todo el proyecto porque el repositorio es público.
 
 **Preguntas del XML original eliminadas**, porque su contenido ya no está en la presentación: los 8 principios de Dan Brown, las estructuras y los 5 patrones de AIMO, la búsqueda en AIMO, los ejemplos de apps con Dashboard y la Ley de Hick.
 

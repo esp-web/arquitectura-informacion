@@ -39,7 +39,7 @@ function QName($q) {
 function Head($q, [string]$type, [string]$penalty, [string]$grade) {
   $gf = if ($q.f) { Get-Cdata "<p>$(Get-HtmlEsc $q.f)</p>" } else { '' }
   $qt = "<p>$(Get-HtmlEsc $q.q)</p>"
-  if ($q.au) { $qt +="<p><em>Pregunta propuesta por $(Get-HtmlEsc $q.au).</em></p>" }
+  if ($q.au) { $qt +="<p><em>Pregunta propuesta por $(Get-HtmlEsc $q.au.TrimEnd('.')).</em></p>" }
   "<question type=`"$type`"><name><text>$(Get-XmlEsc (QName $q))</text></name><questiontext format=`"html`"><text>$(Get-Cdata $qt)</text></questiontext><generalfeedback format=`"html`"><text>$gf</text></generalfeedback><defaultgrade>$grade</defaultgrade><penalty>$penalty</penalty><hidden>0</hidden><idnumber></idnumber>"
 }
 
