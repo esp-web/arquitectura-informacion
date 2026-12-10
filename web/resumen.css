@@ -1,0 +1,134 @@
+/* Resumen para estudiar: lectura en móvil (vertical) e impresión. Solo blanco, negro y grises. */
+@font-face{font-family:"Jost";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/jost-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Jost";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/jost-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+
+:root{
+  --ink:#141414;
+  --muted:#4a4a4a;
+  --rule:#cfcfcf;
+  --soft:#f2f2f2;
+  --paper:#ffffff;
+  --font:"Jost",system-ui,sans-serif;
+  --measure:40rem;
+  --px:20px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:17.5px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+b,strong,dt,th{font-weight:600}
+abbr[title]{text-decoration:none}
+
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:10}
+.skip:focus{left:8px}
+
+/* ---------- columna de lectura ---------- */
+.top,.toc,main,.credits{max-width:var(--measure);margin-inline:auto;padding-inline:var(--px)}
+
+.top{padding-top:40px;padding-bottom:28px;border-bottom:2px solid var(--ink)}
+.kicker{margin:0 0 14px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{margin:0;font-size:clamp(34px,9vw,52px);line-height:1.02;font-weight:600;letter-spacing:-.02em}
+.sub{margin:10px 0 0;font-size:20px}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;font-size:15px}
+.links a{font-weight:500}
+
+.toc{padding-top:24px;padding-bottom:8px}
+.toc h2{margin:0 0 8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.toc ol{margin:0;padding:0;list-style:none;counter-reset:c}
+.toc li{counter-increment:c;border-bottom:1px solid var(--rule)}
+.toc a{display:flex;gap:14px;padding:11px 0;text-decoration:none;min-height:44px;align-items:center}
+.toc a::before{content:counter(c,decimal-leading-zero);font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px;min-width:1.6em}
+.toc a:hover span,.toc a:hover{text-decoration:underline}
+
+/* ---------- capítulos ---------- */
+.ch{padding-top:44px;padding-bottom:12px}
+.num{margin:0;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ch h2{margin:4px 0 18px;font-size:clamp(27px,7vw,36px);line-height:1.1;font-weight:600;letter-spacing:-.01em;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.ch h3{margin:34px 0 10px;font-size:20px;line-height:1.25;font-weight:600}
+p{margin:0 0 14px}
+ul,ol{margin:0 0 16px;padding-left:1.25em}
+li{margin:0 0 6px}
+li::marker{color:var(--muted)}
+
+.def{font-size:19px;line-height:1.5}
+.key{border-left:3px solid var(--ink);padding:4px 0 4px 14px;margin:22px 0}
+.mini{margin:0 0 6px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+
+/* listas de definiciones: término arriba, descripción debajo */
+dl{margin:0 0 16px}
+dt{margin-top:12px}
+dd{margin:2px 0 0;color:var(--ink)}
+dl dt:first-child{margin-top:0}
+
+/* tablas: en el móvil, cada fila es un bloque */
+table{width:100%;border-collapse:collapse;margin:6px 0 18px;font-size:16.5px}
+thead{display:none}
+tr{display:block;padding:10px 0;border-top:1px solid var(--rule)}
+tr:last-child{border-bottom:1px solid var(--rule)}
+th[scope=row]{display:block;text-align:left}
+td{display:block}
+
+/* esquemas en gris */
+figure{margin:18px 0 20px;padding:12px;background:var(--soft)}
+figure img{filter:grayscale(1) contrast(1.05);margin-inline:auto;max-height:340px;width:auto}
+
+.two{display:grid;gap:4px 28px}
+
+.credits{padding-top:28px;padding-bottom:48px;margin-top:32px;border-top:2px solid var(--ink);font-size:14.5px;color:var(--muted)}
+
+/* ---------- pantallas anchas ---------- */
+@media (min-width:700px){
+  :root{--px:32px}
+  body{font-size:18px}
+  thead{display:table-header-group}
+  tr{display:table-row;padding:0;border:0}
+  th,td,th[scope=row]{display:table-cell;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top;text-align:left}
+  thead th{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom:2px solid var(--ink)}
+  th[scope=row]{width:30%}
+  .two{grid-template-columns:1fr 1fr}
+  dl{display:grid;grid-template-columns:minmax(9em,30%) 1fr;gap:10px 20px}
+  dt,dl dt:first-child{margin:0}
+  dd{margin:0}
+}
+
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* ---------- impresión ---------- */
+@page{size:A4;margin:15mm 16mm 17mm}
+@media print{
+  :root{--px:0;--measure:none}
+  body{font-size:10pt;line-height:1.42}
+  .skip,.links{display:none}
+  .top{padding-top:0;padding-bottom:12pt}
+  h1{font-size:26pt}
+  .toc{padding-top:12pt}
+  .toc ol{columns:2;column-gap:12mm}
+  .toc li{break-inside:avoid}
+  .toc a{min-height:0;padding:3px 0}
+  .ch{padding-top:16pt}
+  .toc + main .ch:first-child{padding-top:0}
+  .num,.ch h2{break-after:avoid}
+  .ch h2{font-size:20pt}
+  .ch h3{font-size:12.5pt;margin-top:18px;break-after:avoid}
+  .def{font-size:11.5pt}
+  figure,tr,.key,.two{break-inside:avoid}
+  dt,dd{break-inside:avoid}
+  figure{background:none;padding:0;margin:10px 0}
+  figure img{max-height:46mm}
+  thead{display:table-header-group}
+  tr{display:table-row;padding:0;border:0}
+  table{font-size:inherit}
+  th,td,th[scope=row]{display:table-cell;padding:5px 10px 5px 0;border-bottom:1px solid var(--rule);vertical-align:top;text-align:left}
+  thead th{font-size:8.5pt;letter-spacing:.06em;text-transform:uppercase;border-bottom:1.5px solid var(--ink)}
+  th[scope=row]{width:28%}
+  dl{display:block}
+  dl::after{content:"";display:block;clear:both}
+  dt,dl dt:first-child{float:left;clear:left;width:30%;margin:0 0 5px;padding-right:14px}
+  dd{margin:0 0 5px 30%}
+  .two{grid-template-columns:1fr 1fr}
+  a{text-decoration:none}
+  .credits{break-before:avoid;margin-top:20px;padding-bottom:0;font-size:9pt}
+}

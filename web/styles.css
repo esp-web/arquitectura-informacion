@@ -225,6 +225,7 @@ figcaption b{color:var(--ink);font-weight:600}
 .mode-slides .cover .meta{position:absolute;left:3.4cqw;right:3.4cqw;top:28cqw}
 .mode-slides .cover-main{position:absolute;left:3.4cqw;top:31cqw}
 .mode-slides .cover-main .pill{font-size:var(--t-c);margin-top:1.6cqw}
+.mode-slides .cover-main .pill + .pill{margin-left:.8cqw}
 .mode-slides .cover h1{font-size:6cqw}
 .mode-slides .cover-side{position:absolute;right:3.4cqw;top:31cqw;width:28cqw}
 .mode-slides .cover .row{margin-top:1.2cqw;height:10.5cqw}
