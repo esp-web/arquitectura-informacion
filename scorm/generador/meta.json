@@ -1,0 +1,17 @@
+{
+ "cats": {
+  "E30": "$course$/top/T3 Arquitectura de la información/1 Examen (30 preguntas)",
+  "RT": "$course$/top/T3 Arquitectura de la información/2 Reserva del profesorado",
+  "RA": "$course$/top/T3 Arquitectura de la información/3 Reserva del alumnado",
+  "E": "$course$/top/T3 Arquitectura de la información/4 Ensayo opcional"
+ },
+ "catTitles": {
+  "E30": "Examen: 20 preguntas del profesorado + 10 del alumnado, por orden de capítulos",
+  "RT": "Reserva del profesorado",
+  "RA": "Reserva del alumnado (propuestas revisadas que no entran en el examen)",
+  "E": "Ensayo opcional (fuera de las 30)"
+ },
+ "essayName": "Ensayo · Análisis de la arquitectura de una pantalla",
+ "essayText": "<p>Analiza la arquitectura de la información de esta pantalla con los conceptos del tema. Identifica y nombra con la terminología correcta, como mínimo:</p><ul><li>La tipología de la página (navegación, consumo, interacción o mixta) y su función principal.</li><li>Los elementos de navegación global y los de navegación contextual.</li><li>Los recursos que mantienen al usuario orientado (migas de pan, jerarquía visual, coherencia…).</li><li>El sistema de búsqueda, si lo hay, y cómo está resuelto.</li><li>Los sistemas de clasificación que reconozcas y la calidad del etiquetado.</li></ul><p>Cuida la redacción y justifica cada afirmación con lo que ves en la imagen.</p>",
+ "essayGrader": "<p>Valorar: uso correcto de la terminología; identificación de la tipología de página; distinción entre navegación global y contextual; recursos de orientación; búsqueda; clasificación y etiquetado; redacción.</p>"
+}

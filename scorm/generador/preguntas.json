@@ -1,0 +1,286 @@
+[
+{"c":"T","t":"mc1","n":"01 · Definición de Morville y Rosenfeld","s":"Morville y Rosenfeld (2007)","src":"Nueva",
+ "q":"Para Morville y Rosenfeld (2007), la arquitectura de la información es, entre otras cosas, la unión de tres sistemas de una aplicación. ¿Cuáles?",
+ "a":[["+","Organización, etiquetado y navegación."],["-","Color, tipografía y maquetación."],["-","Programación, base de datos y servidor."],["-","Investigación, prototipado y testeo."]],
+ "f":"Morville y Rosenfeld la definen como la unión de los sistemas de organización, etiquetado y navegación; también como el diseño estructural de los espacios de información compartida."},
+
+{"c":"T","t":"mcm","n":"02 · Ambigüedad del lenguaje","s":"Principales dificultades","src":"XML #9, sin cambios de contenido; las opciones incorrectas ahora restan",
+ "q":"Una de las dificultades de la arquitectura de la información es la ambigüedad del lenguaje. Selecciona las afirmaciones que describen este problema en un producto digital. Puede haber más de una correcta.",
+ "a":[["+","Llamamos de varias formas a las mismas cosas, y algunas palabras en principio sinónimas tienen connotaciones que otras no tienen."],["+","Los términos que se usan pueden cambiar según el contexto geográfico."],["+","Los términos que se usan pueden cambiar según el contexto social y generacional."],["-","Las diferencias en el uso del lenguaje no son tantas como para tenerlas en cuenta al diseñar la arquitectura de la información."]],
+ "f":"Ambigüedad del lenguaje: llamamos de varias formas a las mismas cosas, y los términos cambian según el contexto geográfico, social o generacional."},
+
+{"c":"T","t":"mcm","n":"03 · Principales dificultades","s":"Principales dificultades","src":"Nueva",
+ "q":"Según Morville y Rosenfeld, ¿cuáles de estas son dificultades principales al diseñar la arquitectura de la información? Puede haber más de una correcta.",
+ "a":[["+","La heterogeneidad de propósitos."],["+","Las diferentes perspectivas: cada autor organiza según su propio modelo mental."],["+","Los aspectos culturales de la sociedad y de la propia organización."],["-","La falta de una paleta de color corporativa."],["-","La velocidad de carga de las imágenes."]],
+ "f":"Las cuatro dificultades son: ambigüedad del lenguaje, heterogeneidad de propósitos, diferentes perspectivas y aspectos culturales."},
+
+{"c":"T","t":"tf","n":"04 · Heterogeneidad de propósitos","s":"Principales dificultades","src":"XML #23, sin cambios",
+ "q":"Los productos digitales actuales suelen atender más de un propósito, pero esto no afecta en nada a su arquitectura de la información.","v":false,
+ "f":"Falso. La heterogeneidad de propósitos es una de las dificultades: una web debe dar acceso por artículo, capítulo, sección, cita…"},
+
+{"c":"T","t":"match","n":"05 · Usuario, contenido y contexto","s":"Usuario, contenido y contexto","src":"Nueva",
+ "q":"Antes de diseñar la arquitectura hay que investigar tres aspectos. Relaciona cada uno con lo que estudia.",
+ "p":[["Qué saben del tema y qué necesitan hacer, encontrar o aprender.","Usuarios"],["De qué contenido disponemos y cuál necesitamos.","Contenido"],["Objetivos del usuario y del negocio, personas implicadas, dispositivos y limitaciones.","Contexto"]],
+ "f":"Usuarios, contenido y contexto: por eso, antes de diseñar la arquitectura hay que investigar con usuarios."},
+
+{"c":"R","t":"mcm","n":"06 · Ideas básicas","s":"Ideas básicas","src":"XML #10, adaptada a las 6 ideas actuales. En reserva: repite la de C.S.P.",
+ "q":"Para diseñar la arquitectura de la información de un producto digital hay que tener en cuenta unas ideas básicas. Selecciona las correctas.",
+ "a":[["+","Organizar la información desde el punto de vista del usuario final."],["+","Usar palabras que el usuario entienda."],["+","Mostrar con claridad dónde está el usuario y los pasos que puede dar."],["-","Ofrecer la información de un modo simple o complejo no afecta a la satisfacción del usuario, solo a la eficiencia del producto."],["-","Mostrar de manera sofisticada la ubicación del usuario."],["-","Aumentar siempre el número de pasos para que cada uno sea muy sencillo."]],
+ "f":"Las seis ideas: organizar desde el punto de vista del usuario, ofrecer la información de modo simple, usar palabras que entienda, mostrar con claridad dónde está, mostrar con claridad los pasos que puede dar y buscar su satisfacción dentro de la lógica del negocio."},
+
+{"c":"T","t":"mc1","n":"07 · Problemas de arquitectura: comunicativos","s":"Problemas de arquitectura en una interfaz","src":"Nueva",
+ "q":"La web de una administración usa la jerga interna de la organización y el usuario tiene que esforzarse para entender qué significa cada opción. ¿Qué tipo de problema de arquitectura es?",
+ "a":[["+","Comunicativo: tono o léxico inadecuado."],["-","De navegación y ubicación."],["-","Técnico."],["-","No es un problema de arquitectura de la información."]],
+ "f":"Los problemas comunicativos se deben a un tono o léxico inadecuado: el producto habla la jerga de la organización."},
+
+{"c":"T","t":"tf","n":"08 · Cuándo hace falta diseñar la Arq. Inf.","s":"¿Cuándo hace falta diseñar la Arq. Inf.?","src":"XML #19, reescrita sin la doble negación",
+ "q":"Siempre hay que diseñar una arquitectura de la información rica, aunque el producto tenga tan poca información que no sea necesario agrupar términos ni crear categorías.","v":false,
+ "f":"Falso. Hace falta cuando el volumen de información obliga a agrupar términos o ideas, y esos grupos deben etiquetarse según el modelo mental de los usuarios."},
+
+{"c":"T","t":"mc1","n":"09 · Modelo de contenido","s":"Modelo de contenido","src":"Nueva",
+ "q":"En un proyecto nuevo, sin web previa, definimos la estructura de cada tipo de contenido: qué información tiene, con qué se relaciona y qué metadatos lleva. ¿Cómo se llama este documento?",
+ "a":[["+","Modelo de contenido."],["-","Inventario de contenidos completo."],["-","Wireflow."],["-","Card sorting."]],
+ "f":"El inventario se hace en un rediseño, a partir del contenido que ya existe. En un proyecto nuevo se define un modelo de contenido (por ejemplo, un artículo: autor, categoría, título, imagen destacada…)."},
+
+{"c":"T","t":"mc1","n":"10 · Categorías excluyentes y exhaustivas","s":"Las categorías deben ser…","src":"Nueva",
+ "q":"¿Qué dos condiciones deben cumplir las categorías de una taxonomía?",
+ "a":[["+","Ser mutuamente excluyentes (sin solapamientos) y exhaustivas (entre todas completan el sistema)."],["-","Ser numerosas y tener nombres creativos."],["-","Seguir el organigrama de la empresa y estar ordenadas alfabéticamente."],["-","Tener siempre tres niveles y el mismo número de elementos."]],
+ "f":"Mutuamente excluyentes: claramente diferenciadas, sin solapamientos. Exhaustivas: entre todas completan el sistema que representan."},
+
+{"c":"T","t":"order","n":"11 · Pasos para crear una taxonomía","s":"Pasos para crear una taxonomía","src":"XML #17, reducida de 8 a los 6 pasos actuales",
+ "q":"Ordena los pasos para crear una taxonomía.",
+ "o":["Reunir los conceptos: de la investigación con usuarios, los datos existentes, los expertos y los términos del negocio.","Hacer un inventario de contenidos detallado.","Buscar si existe una taxonomía estándar del sector y adaptarla al contexto.","Crear reglas que definan cómo se agrupan los contenidos.","Nombrar los grupos con términos que informen al usuario, no solo con la jerga del negocio.","Fijar las relaciones padre-hijo y las relaciones entre categorías."],
+ "f":"Reunir, inventariar, buscar un estándar, crear reglas, nombrar, jerarquizar y relacionar."},
+
+{"c":"R","t":"match","n":"12 · Sistemas de clasificación exactos","s":"Exactos y ambiguos","src":"XML #5, añadida la numérica. En reserva: repite la de P.R.G.",
+ "q":"Los sistemas de clasificación exactos son objetivos y útiles cuando el usuario busca algo que ya conoce. Relaciona cada uno con su definición.",
+ "p":[["Por nombre, título, apellido, producto o departamento, como un diccionario o un directorio.","Alfabética"],["Según cuándo ocurrió: fecha de publicación, acontecimientos históricos, programación de televisión.","Cronológica"],["Según el lugar con el que se relaciona cada contenido.","Geográfica"],["Por posición o valor, en orden ascendente o descendente: precios, tallas, rankings.","Numérica"]],
+ "f":"Los exactos son alfabética, cronológica, geográfica y numérica."},
+
+{"c":"R","t":"match","n":"13 · Sistemas de clasificación ambiguos","s":"Exactos y ambiguos","src":"XML #6, ampliada con tareas, metafórica y por empresa",
+ "q":"Los sistemas de clasificación ambiguos son subjetivos, pero suelen ser más útiles. Relaciona cada uno con su definición.",
+ "p":[["Según las materias o áreas de conocimiento; en un comercio electrónico, los tipos de producto.","Temática o por categorías"],["La información se presenta en secuencia, a medida que el usuario avanza o hace scroll.","Lineal"],["La información se ordena según el paso del proceso al que pertenece, como reservar un vuelo.","Orientada a tareas"],["Crea secciones para cada grupo de usuarios con la información que le interesa.","Orientada a la audiencia"],["Explica el contenido mediante algo que la audiencia reconoce fácilmente.","Metafórica"],["Sigue la estructura interna de la institución: departamentos o áreas de negocio.","Por empresa"]],
+ "f":"Ambiguos: temática, lineal, por tareas, por audiencia, metafórica, por empresa e híbrida (combinación de varios)."},
+
+{"c":"T","t":"mc1","n":"14 · Una clasificación incorrecta","s":"Una clasificación incorrecta","src":"Nueva",
+ "q":"Un menú tiene estas opciones en el mismo nivel: «Alumnos», «Realizar matrícula», «Tecnología y web», «Secretaría» y «Tutores». ¿Cuál es su problema?",
+ "a":[["+","Mezcla varios criterios de clasificación (audiencia, tarea, temática, metafórica) en un mismo nivel, y eso desorienta."],["-","Tiene demasiadas opciones: supera el límite de 7 ± 2."],["-","Debería estar ordenado alfabéticamente."],["-","No tiene ningún problema: la clasificación híbrida consiste justo en esto."]],
+ "f":"Mezclar varios criterios en un mismo nivel desorienta al usuario. La clasificación híbrida combina criterios, pero no en el mismo nivel de un menú."},
+
+{"c":"T","t":"mcm","n":"15 · Card sorting","s":"Card sorting: claves","src":"Nueva",
+ "q":"Selecciona las afirmaciones correctas sobre el card sorting.",
+ "a":[["+","En el card sorting abierto, los participantes ponen nombre a los grupos."],["+","En el card sorting cerrado, los nombres de los grupos ya vienen dados."],["+","Conviene que participen al menos seis personas representativas de los usuarios, cada una por separado."],["-","Es mejor hacerlo en grupo, para que los participantes lleguen a un consenso."],["-","Es una técnica cara que solo se puede hacer con software especializado."]],
+ "f":"Card sorting: fácil y barato. Al menos seis participantes, cada uno por separado para evitar el sesgo del consenso. Abierto: ellos nombran los grupos; cerrado: los nombres vienen dados."},
+
+{"c":"T","t":"mcm","n":"16 · Estructura organizativa","s":"Estructura organizativa","src":"XML #12, sin cambios de contenido; las opciones incorrectas ahora restan",
+ "q":"La estructura organizativa define las relaciones entre los contenidos. Para que sea de calidad, ¿qué es cierto?",
+ "a":[["+","Una estructura eficaz permite al usuario predecir dónde encontrará la información."],["+","La organización y las relaciones de contenidos deben ser coherentes con el usuario: sus expectativas, sus conocimientos y sus experiencias previas."],["-","Podemos prescindir de las expectativas de los usuarios y de sus experiencias previas."],["-","Es necesario que todos los contenidos estén relacionados con todos los contenidos."]],
+ "f":"Una buena estructura permite al usuario predecir dónde encontrará la información, y debe ser coherente con sus expectativas, conocimientos y experiencias previas."},
+
+{"c":"T","t":"mc1","n":"17 · Escalabilidad: amplia o profunda","s":"¿Qué es más escalable…?","src":"Nueva",
+ "q":"¿Qué tipo de jerarquía es más escalable?",
+ "a":[["+","La amplia y poco profunda, porque tiene más categorías generales donde incluir contenidos nuevos sin reestructurarlo todo."],["-","La profunda, porque cada nivel nuevo admite más contenido."],["-","Las dos por igual: la escalabilidad no depende de la forma de la jerarquía."],["-","Ninguna: solo la estructura matricial es escalable."]],
+ "f":"La amplia y poco profunda. Escalabilidad es la capacidad de un sistema de crecer de forma eficiente."},
+
+{"c":"T","t":"tf","n":"18 · Amplitud y profundidad: 7 ± 2 y 3 clics","s":"Amplitud y profundidad","src":"Nueva",
+ "q":"Como referencia, conviene no superar 7 ± 2 opciones en un mismo nivel y que el usuario llegue a cualquier contenido en 3 clics como máximo desde la página de inicio.","v":true,
+ "f":"Verdadero. Con más de diez opciones en el menú principal el usuario se siente abrumado; con más de cuatro o cinco niveles, se rinde."},
+
+{"c":"T","t":"tf","n":"19 · Jerarquía estricta y polijerarquía","s":"Jerarquías estrictas y polijerarquías","src":"XML #21, sin cambios",
+ "q":"Las jerarquías pueden ser estrictas o polijerarquías. En una polijerarquía, un elemento solo puede pertenecer a una categoría padre.","v":false,
+ "f":"Falso. Eso define la jerarquía estricta. En una polijerarquía, un elemento puede colgar de varias categorías padre."},
+
+{"c":"T","t":"tf","n":"20 · Estructura secuencial","s":"Estructura secuencial / matricial","src":"XML #22, sin cambios",
+ "q":"En una estructura secuencial, los contenidos están interconectados entre sí sin seguir un único camino lineal o jerárquico.","v":false,
+ "f":"Falso. Eso describe la estructura matricial o en red. La secuencial marca un camino paso a paso y presupone un orden óptimo."},
+
+{"c":"T","t":"mc1","n":"21 · Modelo de base de datos o catálogo","s":"Modelo de base de datos o catálogo","src":"Nueva",
+ "q":"¿Qué caracteriza al modelo de base de datos o catálogo?",
+ "a":[["+","Es una variante ascendente (bottom-up) que se apoya en los metadatos; todos los elementos comparten las mismas piezas y se pueden filtrar."],["-","Sigue un modelo de arriba abajo, de lo general a lo específico, como un árbol genealógico."],["-","Marca un único camino paso a paso, como un proceso de compra."],["-","Conecta los contenidos sin orden aparente y con muchos enlaces dentro del texto."]],
+ "f":"El catálogo es ascendente y se apoya en los metadatos (nombre, marca, precio…). Es ideal para colecciones homogéneas, y lo habitual es combinarlo con una jerarquía en los primeros niveles."},
+
+{"c":"R","t":"mcm","n":"22 · Navegación global","s":"Navegación global","src":"XML #13, ajustada a los ejemplos de la diapositiva; las opciones incorrectas ahora restan",
+ "q":"Selecciona las afirmaciones correctas sobre la navegación global.",
+ "a":[["+","Está disponible en todas las pantallas de la interfaz."],["+","Son ejemplos el logotipo que lleva al inicio, el menú principal, la ayuda y el inicio de sesión."],["+","Permite moverse por la estructura de forma no lineal."],["-","Cuando la foto de un artículo funciona como enlace, también es navegación global."],["-","Solo aparece en una zona concreta de la interfaz o en la pantalla de un tema."]],
+ "f":"La navegación global está en todas las pantallas y permite moverse de forma no lineal. La que aparece solo en una zona o un tema es la contextual."},
+
+{"c":"T","t":"mc1","n":"23 · Navegación contextual","s":"Navegación contextual","src":"Nueva",
+ "q":"Durante la instalación de un programa aparece un menú que solo existe en esas pantallas y permite moverse por los pasos de la instalación. ¿Qué tipo de navegación es?",
+ "a":[["+","Navegación contextual."],["-","Navegación global."],["-","Migas de pan."],["-","Fat footer."]],
+ "f":"La navegación contextual solo aparece en una zona concreta o en la pantalla de un tema. También lo son los menús secundarios y los que aparecen al seleccionar un elemento."},
+
+{"c":"T","t":"mc1","n":"24 · Satisficing","s":"¿Cómo se llama este patrón de comportamiento?","src":"Nueva",
+ "q":"El usuario hace clic en la primera opción que le parece suficientemente buena, sin leer todas las demás. ¿Cómo se llama este patrón de comportamiento?",
+ "a":[["+","Satisficing."],["-","Card sorting."],["-","Wireflow."],["-","Polijerarquía."]],
+ "f":"Satisficing (de satisfy y suffice): elegir la primera opción que parece suficientemente buena. Por eso las etiquetas deben adaptarse a lo que el usuario espera."},
+
+{"c":"T","t":"match","n":"25 · Tipos de etiquetas","s":"Tipos de etiquetas","src":"Nueva",
+ "q":"Relaciona cada tipo de etiqueta con su descripción.",
+ "p":[["Hipervínculos dentro del texto; deben ser directos y significativos.","Enlaces contextuales"],["Anuncian el contenido de una sección; su tipografía y su color indican jerarquía.","De cabecera"],["Pocas opciones presentes en casi todas las pantallas; exigen diseño y consistencia.","De navegación"],["Una alternativa a la búsqueda libre, como un índice alfabético.","De índice"],["Representan el contenido de forma figurada; mejor acompañados de texto.","Iconos"]],
+ "f":"Es etiqueta todo lo que describe una porción de contenido: enlaces, cabeceras, iconos…"},
+
+{"c":"T","t":"mc1","n":"26 · Páginas de navegación","s":"Páginas de navegación","src":"XML #14, sin cambios",
+ "q":"¿Cuál es el objetivo principal de una página de navegación?",
+ "a":[["+","Ayudar al usuario a decidir dónde está la información que busca y cómo llegar hasta ella."],["-","Permitir al usuario consumir o procesar la información."],["-","Permitir al usuario introducir o manipular datos."]],
+ "f":"Las páginas de navegación son páginas de paso: deben favorecer su propio abandono y llevar al siguiente paso."},
+
+{"c":"T","t":"mcm","n":"27 · Destacado, búsqueda y lista","s":"Destacado, búsqueda y lista","src":"XML #16. Corregido un fallo: era de respuesta única pero daba puntuación parcial",
+ "q":"Muchas portadas (páginas de navegación de inicio) combinan tres elementos. Selecciona cuáles.",
+ "a":[["+","Un elemento destacado (producto, noticia, artículo) para atraer al usuario."],["+","Una caja de búsqueda para quien sabe lo que busca."],["+","Una lista de elementos o categorías para explorar."],["-","Un formulario de registro obligatorio antes de ver el contenido."],["-","La búsqueda avanzada con todos sus filtros desplegados."]],
+ "f":"Destacado, búsqueda y lista. La búsqueda avanzada confunde a muchos usuarios: mejor en la página de resultados que en la de inicio."},
+
+{"c":"T","t":"mcm","n":"28 · Para qué sirve un wireframe","s":"Para qué sirve un wireframe","src":"XML #15, sin cambios de contenido; las opciones incorrectas ahora restan",
+ "q":"¿Qué afirmaciones son ciertas sobre el wireframe en el diseño de la arquitectura de la información?",
+ "a":[["+","Permite planificar la disposición de los contenidos y la jerarquía."],["+","Es una herramienta de comunicación entre diseño, desarrollo, cliente y el resto del equipo."],["+","Ayuda a detectar problemas en una fase temprana, cuando los cambios son rápidos y baratos."],["-","Incluye los colores, las tipografías y las imágenes finales."],["-","Su objetivo principal es investigar las necesidades del usuario."]],
+ "f":"El wireframe sirve para planificar, comunicar, detectar problemas pronto y ahorrar tiempo. No incluye colores, tipografías ni imágenes finales."},
+
+{"c":"T","t":"match","n":"29 · Tipos de wireframe según su fidelidad","s":"Tipos de wireframe según su fidelidad","src":"XML #7, sin cambios de contenido",
+ "q":"Los wireframes se clasifican según su nivel de detalle o fidelidad. Empareja cada tipo con su definición.",
+ "p":[["Bocetos a mano o con herramientas simples; solo estructura y flujo, habituales en la lluvia de ideas.","Baja fidelidad"],["Hechos con software, con espaciado preciso y grises para la jerarquía, sin diseño final.","Media fidelidad"],["Muy cerca del producto final, con contenido real y tipografía; a menudo interactivos (prototipos).","Alta fidelidad"]],
+ "f":"Baja, media y alta fidelidad."},
+
+{"c":"T","t":"tf","n":"30 · Sitemap","s":"Sitemap","src":"Nueva (sustituye a la del wireflow, XML #24, que pasa a reserva)",
+ "q":"El sitemap es una lista de URLs pensada sobre todo para que el usuario navegue por el sitio.","v":false,
+ "f":"Falso. El sitemap muestra la jerarquía y las relaciones de las pantallas clave; es una herramienta de planificación, no una lista de URLs ni algo pensado para el usuario (aunque a veces se muestre en el pie)."},
+
+{"c":"R","t":"tf","n":"R1 · Wireflow","s":"Wireflow","src":"XML #24, sin cambios (reserva)",
+ "q":"El wireflow es útil para documentar y comunicar flujos de trabajo complejos, como procesos de compra, registros o configuraciones de usuario.","v":true,
+ "f":"Verdadero. El wireflow combina los wireframes con la lógica de un diagrama de flujo: estructura, interacción y navegación."},
+
+{"c":"A","t":"tf","n":"Páginas de interacción","au":"N.G.R.L.","s":"Páginas de interacción","note":"Redacción pulida.",
+ "orig":"Las páginas de interacción funcionan para manipular o introducir datos?",
+ "q":"En las páginas de interacción, el usuario introduce o manipula datos: escribe, dibuja, edita, borra…","v":true,
+ "f":"Verdadero. Pueden ser muy simples, como la portada de Google, o muy complejas."},
+
+{"c":"A","t":"mc1","n":"Páginas mixtas","au":"N.G.R.L.","why":"Hay que entender que siempre predomina una función, aunque la página combine varias.","s":"Páginas mixtas","note":"Las opciones originales eran confusas (la B y la C no se entendían y la D las combinaba). Se reescriben según la diapositiva.",
+ "orig":"Cómo funcionan las páginas mixtas? A) Varias pestañas en una sola página. B) Combinan la función principal de la página. C) Combinan interacción y consumo. D) B y C son correctas",
+ "q":"¿Qué caracteriza a una página mixta?",
+ "a":[["+","Combina varios tipos de página, pero siempre predomina uno: su función principal."],["-","Reparte el mismo peso entre todos los tipos, sin que predomine ninguno."],["-","Muestra varias pestañas dentro de una misma página."],["-","Es una página de navegación que no lleva a ningún sitio."]],
+ "f":"Google Maps combina interacción y consumo; predomina el consumo, porque el mapa está para verlo."},
+
+{"c":"A","t":"mc1","n":"Por qué incluir un buscador","au":"C.G.M.","why":"Pide los dos argumentos, control y rescate, que no son evidentes.","s":"Por qué incluir un buscador","note":"Distractores más verosímiles y una opción más.",
+ "orig":"Por qué se debería incluir un buscador en una web: a. Por el control y el rescate; b. Por la apariencia y categorías; c. Por la amplitud y dependencia a las opciones del menú",
+ "q":"¿Por qué conviene incluir un buscador en una web?",
+ "a":[["+","Por el control (el usuario decide su camino sin depender del menú) y el rescate (si se desorienta, puede seguir)."],["-","Porque mejora la apariencia de la cabecera y reduce el número de categorías."],["-","Porque permite eliminar la navegación global."],["-","Porque así el usuario depende más de las opciones del menú."]],
+ "f":"Control y rescate. Por eso conviene que el buscador esté en todas las páginas."},
+
+{"c":"A","t":"tf","n":"Cómo diseñar la búsqueda","au":"C.G.M.","s":"Cómo diseñar la búsqueda","note":"Era demasiado obvia; se completa con el detalle de la anchura de la caja.",
+ "orig":"Para diseñar la búsqueda se necesita una caja de texto con un botón o lupa. Verdadero",
+ "q":"Para diseñar la búsqueda basta una caja de texto con un botón («Buscar» o una lupa), lo bastante ancha para una búsqueda habitual.","v":true,
+ "f":"Verdadero. Además, la búsqueda avanzada es mejor ponerla en la página de resultados que en la de inicio."},
+
+{"c":"A","t":"mc1","n":"Inventario completo y parcial","au":"R.R.R.","why":"Los distractores son verosímiles y obligan a conocer bien la diferencia.","s":"Inventario de contenidos","note":"Bien planteada; solo se acortan las opciones.",
+ "orig":"¿Qué diferencia principal existe entre un inventario de contenidos completo y uno parcial? (b correcta)",
+ "q":"¿Qué diferencia principal hay entre un inventario de contenidos completo y uno parcial?",
+ "a":[["+","El completo recoge todas las páginas, todos los archivos y el contenido generado por los usuarios; el parcial da una idea de los tipos de contenido, los niveles y las categorías."],["-","El completo se hace con una hoja de cálculo y el parcial necesita un gestor de contenidos."],["-","El completo sirve para eliminar contenido y el parcial solo se usa en proyectos nuevos sin web previa."],["-","El completo ordena las páginas por fecha de modificación y el parcial, por su URL."]],
+ "f":"Completo: todas las páginas, archivos (PDF, vídeo, audio, imágenes) y contenido de los usuarios. Parcial: tipos de contenido, niveles y categorías."},
+
+{"c":"A","t":"tf","n":"Contenidos estructurados","au":"R.R.R.","s":"Contenidos estructurados y no estructurados","note":"Se ancla a la definición de la diapositiva (piezas bien definidas y plantillas).",
+ "orig":"Una de las ventajas de trabajar con contenidos estructurados es que permiten mantener la coherencia visual y de información entre cientos de páginas del mismo tipo. Verdadero",
+ "q":"Los contenidos estructurados se dividen en piezas bien definidas, como una ficha de producto, y permiten usar plantillas; así se mantiene la coherencia entre muchas páginas del mismo tipo.","v":true,
+ "f":"Verdadero. En los no estructurados, la composición varía de uno a otro."},
+
+{"c":"A","t":"tf","n":"Estructura matricial: orden y jerarquía","au":"P.R.G.","s":"Estructura matricial","note":"La trampa estaba en una sola palabra («con un orden aparente»); se hace más clara.",
+ "orig":"En una estructura matricial... con un orden aparente y con ninguna o poca jerarquía. Falso",
+ "q":"En una estructura matricial (en red o hipertexto), los contenidos se conectan entre sí siguiendo un orden claro y una jerarquía fuerte.","v":false,
+ "f":"Falso. La matricial no tiene orden aparente y tiene poca o ninguna jerarquía; puede desorientar al usuario."},
+
+{"c":"A","t":"mcm","n":"Tipos de clasificación","au":"P.R.G.","s":"Sistemas de clasificación","note":"Se cambian los distractores en broma («Geofágica», «Orientada al norte», «Incorrecta») por otros verosímiles.",
+ "orig":"Selecciona todos los tipos de clasificación correctos: Alfabética, Numérica, Analógica, Geofágica, Temática, Orientada a tareas, Orientada al norte, Híbrida, Por empresa, Incorrecta",
+ "q":"Selecciona los sistemas de clasificación que aparecen en el tema.",
+ "a":[["+","Alfabética."],["+","Numérica."],["+","Temática."],["+","Orientada a tareas."],["+","Híbrida."],["+","Por empresa."],["-","Analógica."],["-","Cromática."],["-","Por popularidad."]],
+ "f":"Exactos: alfabética, cronológica, geográfica, numérica. Ambiguos: temática, lineal, por tareas, por audiencia, metafórica, por empresa e híbrida."},
+
+{"c":"A","t":"mc1","n":"App de recetas: sistema de clasificación","au":"J.J.G.R.","s":"Temática o por categorías","note":"La original era demasiado obvia; ahora pregunta qué sistema de clasificación se usa.",
+ "orig":"En una app de recetas, ¿para qué sirve organizar los platos en Entrantes, Platos principales y Postres? (b: facilitar que el usuario encuentre las recetas)",
+ "q":"Una app de recetas organiza los platos en «Entrantes», «Platos principales» y «Postres». ¿Qué sistema de clasificación usa?",
+ "a":[["+","Temático o por categorías."],["-","Cronológico."],["-","Alfabético."],["-","Orientado a la audiencia."]],
+ "f":"Clasifica según el tipo de contenido (de plato), que es el criterio temático o por categorías."},
+
+{"c":"A","t":"mc1","n":"Categorías y etiquetas","au":"J.J.G.R.","why":"Pide distinguir la jerarquía de la clasificación múltiple con un caso concreto.","s":"Etiquetas (tags)","note":"Bien planteada; se añade un distractor.",
+ "orig":"Una camiseta aparece en la categoría Ropa > Camisetas y tiene las etiquetas algodón y verano. ¿Qué diferencia hay entre ambas? (a)",
+ "q":"Una camiseta está en la categoría «Ropa › Camisetas» y tiene las etiquetas «algodón» y «verano». ¿Qué diferencia hay entre categoría y etiquetas?",
+ "a":[["+","La categoría sitúa el producto en un lugar de la jerarquía; las etiquetas describen sus características y permiten una clasificación múltiple."],["-","La categoría organiza el producto y las etiquetas indican su precio."],["-","Las etiquetas forman un árbol jerárquico y las categorías no."],["-","Cumplen exactamente la misma función."]],
+ "f":"Cada contenido tiene un lugar principal en el árbol de categorías, pero puede llevar varias etiquetas, que no forman un árbol."},
+
+{"c":"A","t":"mc1","n":"Ideas básicas: ubicación y pasos","au":"C.S.P.","why":"Los distractores son errores reales: usar la jerga de la organización o seguir el organigrama.","s":"Ideas básicas","note":"Bien planteada; redacción pulida.",
+ "orig":"Dentro de las seis ideas básicas..., ¿cuál de las siguientes directrices es correcta? (B)",
+ "q":"Entre las seis ideas básicas para no perder de vista al usuario, ¿cuál de estas directrices es correcta?",
+ "a":[["+","Mostrar con claridad dónde está el usuario y los pasos que puede dar."],["-","Usar la jerga de la organización para que el usuario aprenda el vocabulario del sector."],["-","Organizar los contenidos según el organigrama de la empresa antes que según el modelo mental del público."],["-","Ocultar la navegación secundaria para obligar al usuario a explorar todas las pantallas."]],
+ "f":"Organizar desde el punto de vista del usuario, ofrecer la información de modo simple, usar sus palabras, mostrar dónde está y qué pasos puede dar, y buscar su satisfacción dentro de la lógica del negocio."},
+
+{"c":"A","t":"mcm","n":"Tareas del arquitecto o la arquitecta","au":"C.S.P.","s":"El arquitecto o la arquitecta de la información","note":"Bien planteada; lenguaje inclusivo como en la presentación.",
+ "orig":"El arquitecto de la información traduce lo decidido en UX a elementos que tendrán forma visual. ¿Cuáles son responsabilidad directa de este perfil? (A, B, C)",
+ "q":"El arquitecto o la arquitecta de la información traduce lo decidido en UX a elementos que tendrán forma visual. ¿Qué tareas le corresponden?",
+ "a":[["+","Diseñar el sistema de búsqueda y los flujos de navegación."],["+","Diseñar el sistema de clasificación de la información y la estructura de navegación."],["+","Diseñar el etiquetado de las opciones y el inventario de contenidos."],["-","Programar el servidor y gestionar la base de datos del proyecto."]],
+ "f":"Diseña la clasificación, el etiquetado, la estructura de navegación y los flujos, el sistema de búsqueda y el inventario de contenidos."},
+
+{"c":"A","t":"mc1","n":"Objetivos de una página","au":"N.G.L.","why":"Tiene una trampa buena: uno de los distractores es la lista de los tipos de página.","s":"Objetivos de una página","note":"Distractores más verosímiles (uno confunde objetivos con tipos de página).",
+ "orig":"¿Cuáles son los objetivos de una página? (B: mostrar información, facilitar una tarea y crear)",
+ "q":"¿Cuáles son los objetivos de una página?",
+ "a":[["+","Mostrar información, facilitar una tarea y crear."],["-","Navegar, consumir e interactuar."],["-","Entretener, vender y recopilar datos."],["-","Atraer, retener y convertir."]],
+ "f":"Mostrar información (mucha de forma somera o una sola en detalle), facilitar una tarea o procesar información, y ofrecer herramientas para crear. Navegación, consumo e interacción son los tipos de página."},
+
+{"c":"A","t":"mc1","n":"Qué considerar en una página de navegación","au":"N.G.L.","s":"Páginas de navegación: qué considerar","note":"Los distractores eran absurdos (procesador, RAM); se cambian por otros del tema.",
+ "orig":"¿Qué aspectos se deben considerar al diseñar una página de navegación? (A)",
+ "q":"¿Qué aspectos hay que considerar al diseñar una página de navegación?",
+ "a":[["+","Cuántos resultados mostrar, si hay jerarquía, cómo se ordenan, cómo se busca y filtra, y qué información tiene cada elemento."],["-","El color corporativo, la tipografía y el logotipo."],["-","El formato del contenido, su extensión y cuánto tiempo estará vigente."],["-","Las anotaciones, las flechas y los conectores entre pantallas."]],
+ "f":"Cantidad de resultados y espacio, jerarquía, orden, búsqueda y filtros, e información u operaciones de cada elemento."},
+
+{"c":"A","t":"mc1","n":"Estructura paso a paso","au":"A.M.G.","s":"Estructura secuencial","note":"«Más lineal y predecible» era ambiguo; se usa la definición de la diapositiva. Sustituye también a la P1 de L.V.C., que preguntaba lo mismo.",
+ "orig":"¿Qué estructura organizativa es más lineal y predecible? Jerárquica / En red / Secuencial",
+ "q":"¿Qué estructura marca un camino paso a paso, presupone un orden óptimo de los contenidos y se usa en tutoriales y procesos de compra?",
+ "a":[["+","Secuencial."],["-","Jerárquica."],["-","Matricial o en red."],["-","Catálogo."]],
+ "f":"La secuencial. Su rigidez puede hacer la navegación lenta y tediosa."},
+
+{"c":"A","t":"tf","n":"Jerarquía amplia","au":"A.M.G.","s":"Jerarquía amplia o profunda","note":"Con solo dos opciones, se convierte en verdadero/falso.",
+ "orig":"Una jerarquía en la que hay muchos elementos en el primer nivel general es: Profunda / Amplia",
+ "q":"Una jerarquía con muchos elementos en el primer nivel y pocos niveles es una jerarquía profunda.","v":false,
+ "f":"Falso. Es amplia. La profunda tiene pocos elementos en el primer nivel y muchos niveles."},
+
+{"c":"A","t":"mc1","n":"Qué es la navegación global","au":"R.M.R.","s":"Navegación global","note":"Bien planteada; se añade un distractor.",
+ "orig":"¿Qué es la navegación global? (1 opción verdadera)",
+ "q":"¿Qué es la navegación global?",
+ "a":[["+","La que está disponible en todas las pantallas: el logotipo que lleva al inicio, el menú principal…"],["-","La que solo permite moverse por la web de forma lineal."],["-","La que aparece solo en una zona concreta o en la pantalla de un tema."],["-","La que se muestra únicamente en el pie de página."]],
+ "f":"Disponible en todas las pantallas; permite moverse por la estructura de forma no lineal."},
+
+{"c":"A","t":"mc1","n":"Las tres estructuras básicas","au":"R.M.R.","s":"Jerarquía visual de la navegación (recuerda)","note":"Error de contenido: las tres estructuras no son «de la jerarquía visual de la navegación», sino las estructuras de organización básicas. Se corrige el enunciado.",
+ "orig":"¿Qué tres estructuras básicas existen en cuanto a la jerarquía visual de la navegación? (Jerarquía, lineal y en red)",
+ "q":"¿Cuáles son las tres estructuras de organización básicas, que lo normal es combinar?",
+ "a":[["+","Jerárquica, lineal (secuencial) y en red (matricial)."],["-","Tipografía, imágenes y botones."],["-","Menú, etiquetas y botones."],["-","Global, contextual y local."]],
+ "f":"Jerárquica, secuencial y matricial (o jerárquica, lineal y en red). Lo normal es combinarlas."},
+
+{"c":"A","t":"match","n":"Cómo mantener al usuario orientado","au":"R.M.R.","why":"Emparejamiento de 6 elementos que cubre una diapositiva entera.","s":"Cómo mantener al usuario orientado","note":"Bien planteada; se convierte en emparejamiento.",
+ "orig":"Estas son formas de mantener al usuario orientado durante su navegación, reorganiza para que las definiciones sean correctas",
+ "q":"Relaciona cada recurso para mantener al usuario orientado con su descripción.",
+ "p":[["Misma estructura, color, tipografía y logotipo en todas las pantallas.","Coherencia visual"],["Arriba a la izquierda, lo más importante; nunca dos menús en zonas equivalentes.","Jerarquía visual"],["Dicen dónde está y de dónde viene: Inicio › Sección › Subsección.","Migas de pan"],["De un color distinto al de los enlaces sin visitar.","Enlaces visitados"],["Dos opciones que hacen lo mismo hacen dudar.","Sin redundancia"],["Da una visión global y ayuda a reorientarse.","Mapa del sitio"]],
+ "f":"Coherencia visual, jerarquía visual, migas de pan, enlaces visitados, sin redundancia y mapa del sitio."},
+
+{"c":"A","t":"mc1","n":"Qué es la etiqueta","au":"P.D.P.","s":"La etiqueta","note":"Bien planteada; se añade un distractor.",
+ "orig":"La etiqueta es... (a)",
+ "q":"¿Qué es la etiqueta en arquitectura de la información?",
+ "a":[["+","El texto de un elemento interactivo; transmite la organización, la navegación y el tono del producto."],["-","Cualquier texto de la página, sea o no interactivo."],["-","El texto de un elemento fijo que no lleva a ningún sitio."],["-","El nombre del archivo de cada página."]],
+ "f":"La etiqueta transmite también los valores y la imagen de la marca. Es etiqueta todo lo que describe una porción de contenido: enlaces, cabeceras, iconos…"},
+
+{"c":"A","t":"mc1","n":"Qué evitar al etiquetar","au":"P.D.P.","why":"Dos distractores mezclan cosas que hay que hacer, como la consistencia y un solo enlace, con cosas que hay que evitar.","s":"Más recomendaciones y qué evitar","note":"No indicaba la respuesta correcta; es la c.",
+ "orig":"¿Qué debemos evitar a la hora de incluir etiquetas en la web? (sin marcar)",
+ "q":"¿Qué hay que evitar al etiquetar?",
+ "a":[["+","Dobles sentidos, solapamientos, etiquetas vacías y arbitrariedad."],["-","Dobles sentidos, arbitrariedad, un solo enlace y etiquetas vacías."],["-","Dobles sentidos, solapamientos, etiquetas vacías y consistencia."]],
+ "f":"Evitar: dobles sentidos, arbitrariedad, etiquetas vacías y solapamientos. Hacer: consistencia, uso cotidiano, corrección y un solo enlace."},
+
+{"c":"A","t":"mc1","n":"Enlaces de índice","au":"L.V.C.","why":"Pide distinguir los enlaces de vecindad, de retorno y de índice.","s":"Cómo suavizar una estructura secuencial","note":"Bien planteada; se añade un distractor.",
+ "orig":"¿Qué tipo de enlace se usa en la estructura secuencial cuando quieres saltar a una información concreta? (De índice)",
+ "q":"En una estructura secuencial, ¿qué tipo de enlace permite saltar a una información concreta?",
+ "a":[["+","De índice."],["-","De vecindad."],["-","De retorno."],["-","Contextual."]],
+ "f":"De vecindad: moverse entre elementos del mismo nivel. De retorno: volver a pantallas anteriores. De índice: saltar a una información concreta."},
+
+{"c":"A","t":"tf","n":"Estructura matricial de arriba abajo","au":"L.V.C.","s":"Estructura jerárquica / matricial","note":"Bien planteada.",
+ "orig":"La estructura matricial sigue un modelo de arriba a abajo. Falso",
+ "q":"La estructura matricial sigue un modelo de arriba abajo (top-down), de lo general a lo específico.","v":false,
+ "f":"Falso. El modelo de arriba abajo es el de la estructura jerárquica."},
+
+{"c":"A","t":"tf","n":"Enlaces en una estructura en red","au":"L.V.C.","why":"Lo intuitivo es pensar que más enlaces es mejor, y la respuesta es la contraria.","s":"Recomendaciones para una estructura en red","note":"Bien planteada.",
+ "orig":"En la estructura de red se recomienda usar muchos enlaces para que el usuario pueda acceder a más contenidos. Falso",
+ "q":"En una estructura en red se recomienda usar muchos enlaces para que el usuario pueda acceder a más contenidos.","v":false,
+ "f":"Falso. Solo los enlaces necesarios: claros y relevantes."}
+]
