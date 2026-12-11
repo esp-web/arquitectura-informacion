@@ -54,7 +54,7 @@
   <p>Su objetivo: una estructura que permita al usuario saber <b>dónde está, qué puede hacer y dónde encontrar lo que necesita</b>, rápido y sin confusión.</p>
 
   <h3>Morville y Rosenfeld (2007)</h3>
-  <p>Autores clásicos de la disciplina. Para ellos, la Arq. Inf. es:</p>
+  <p>La Arq. Inf. es:</p>
   <ul>
     <li>El diseño estructural de los espacios de información compartida.</li>
     <li>La unión de los sistemas de <b>organización, etiquetado y navegación</b> de una aplicación.</li>
@@ -102,9 +102,10 @@
     <li>Busca su satisfacción dentro de la lógica del negocio.</li>
   </ol>
 
-  <p class="key">Una buena arquitectura de la información <b>pasa inadvertida</b>: el usuario solo la nota cuando está mal hecha.</p>
+  <p class="key">Una buena arquitectura de la información <b>pasa inadvertida</b>: el usuario solo la nota cuando está mal hecha (la navegación confunde o la organización no tiene sentido). Si todo va bien, la experiencia es natural y eficiente.</p>
 
   <h3>Problemas de arquitectura en una interfaz</h3>
+  <p>Pueden aparecer solos o combinados. No son los únicos: también hay problemas técnicos, visuales o de interacción.</p>
   <dl>
     <dt>Comunicativos</dt><dd>Tono o léxico inadecuado: el producto habla la jerga de la organización y el usuario tiene que esforzarse para entenderlo.</dd>
     <dt>De navegación y ubicación</dt><dd>Al usuario le cuesta encontrar los contenidos o moverse entre ellos.</dd>
@@ -121,7 +122,7 @@
   <p>No podemos organizar algo sin saber qué estamos organizando.</p>
 
   <h3>Inventario (en un rediseño)</h3>
-  <p>Partimos de contenido que ya existe y lo analizamos para decidir qué se queda, qué se descarta y qué falta. Basta una hoja de cálculo: página, ubicación, plantilla, tipo, fecha de modificación y decisión.</p>
+  <p>Partimos de contenido que ya existe y lo analizamos para decidir qué se queda, qué se descarta y qué falta. Basta una hoja de cálculo: página, ubicación, plantilla, tipo, fecha de modificación y decisión (mantener, revisar, actualizar o eliminar).</p>
   <dl>
     <dt>Completo</dt><dd>Todas las páginas, todos los archivos (PDF, vídeo, audio, imágenes) y el contenido generado por los usuarios.</dd>
     <dt>Parcial</dt><dd>Da una idea de los tipos de contenido, los niveles y las categorías.</dd>
@@ -136,10 +137,10 @@
   <p>A partir de la investigación con usuarios, el análisis de la competencia y la lluvia de ideas:</p>
   <ul>
     <li>¿Qué <b>formato</b> es el ideal? (para montar un mueble, mejor un vídeo corto que un texto largo).</li>
-    <li>¿Qué <b>extensión</b> tendrá?</li>
-    <li>¿A qué <b>audiencia</b> va dirigido?</li>
-    <li>¿Cuánto tiempo estará <b>vigente</b>?</li>
-    <li>¿Cómo se <b>actualizará</b>?</li>
+    <li>¿Qué <b>extensión</b> tendrá? (una ficha de producto: 3 o 4 líneas y las especificaciones en una lista).</li>
+    <li>¿A qué <b>audiencia</b> va dirigido? (en la web de la escuela, aspirantes, alumnado y profesorado necesitan información distinta).</li>
+    <li>¿Cuánto tiempo estará <b>vigente</b>? (el horario de un curso caduca cada año; la historia de la escuela, no).</li>
+    <li>¿Cómo se <b>actualizará</b>? (las noticias las publica cada semana el equipo de comunicación desde el gestor de contenidos).</li>
   </ul>
 
   <h3>Contenidos estructurados y no estructurados</h3>
@@ -153,10 +154,10 @@
 <section id="c3" class="ch">
   <p class="num">Capítulo 3</p>
   <h2>Taxonomía web</h2>
-  <p class="def">El sistema de clasificación, organización y etiquetado del contenido de una web o una app. Es un pilar de la Arq. Inf.: ayuda a encontrar, comprender y recorrer la información, y mejora la usabilidad y la accesibilidad.</p>
+  <p class="def">El sistema de clasificación, organización y etiquetado del contenido de una web o una app. Ayuda a encontrar, comprender y recorrer la información, y mejora la usabilidad y la accesibilidad.</p>
   <p><b>Define:</b> los tipos de contenido (páginas, productos, artículos…), la estructura jerárquica y las relaciones entre las piezas de contenido. Cada producto queda descrito por la ruta de categorías a la que pertenece.</p>
   <figure><img src="img/svg/taxonomia.svg" alt="Árbol de categorías de una tienda con sus subcategorías." width="760" height="246" loading="lazy"></figure>
-  <p><b>Beneficios:</b> mejor experiencia (se encuentra rápido lo que se busca), anticipación (el usuario sabe dónde buscar), mejor SEO y un lenguaje común entre el sitio y el usuario.</p>
+  <p><b>Beneficios:</b> mejor experiencia (se encuentra rápido lo que se busca, con menos fricción y frustración), anticipación (si entiende cómo se relacionan las categorías, sabe dónde buscar y cómo moverse), mejor SEO y un lenguaje común entre el sitio y el usuario.</p>
 
   <h3>Componentes clave</h3>
   <dl>
@@ -196,8 +197,8 @@
   <table>
     <thead><tr><th scope="col">Sistema</th><th scope="col">Cómo ordena</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Alfabética</th><td>Por nombre, título, apellido, producto, servicio o departamento. Enciclopedias, diccionarios, directorios.</td></tr>
-      <tr><th scope="row">Cronológica</th><td>Según cuándo ocurrió: fecha de publicación, acontecimientos históricos, programación de televisión. El timeline de una red social usa el orden cronológico inverso.</td></tr>
+      <tr><th scope="row">Alfabética</th><td>Por nombre, título, apellido, producto, servicio o departamento. Enciclopedias, diccionarios, directorios. P. ej., Amazon.</td></tr>
+      <tr><th scope="row">Cronológica</th><td>Según cuándo ocurrió: fecha de publicación, acontecimientos históricos, programación de televisión. El timeline de una red social usa el orden cronológico inverso: lo más reciente, primero. P. ej., Movistar Plus+.</td></tr>
       <tr><th scope="row">Geográfica</th><td>Según el lugar con el que se relaciona cada contenido.</td></tr>
       <tr><th scope="row">Numérica</th><td>Por posición o valor, en orden ascendente o descendente: precios, descuentos, tallas, rankings, prioridades.</td></tr>
     </tbody>
@@ -208,26 +209,32 @@
   <table>
     <thead><tr><th scope="col">Sistema</th><th scope="col">Cómo ordena</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Temática o por categorías</th><td>Según las materias o áreas de conocimiento; en un comercio electrónico, los tipos de producto.</td></tr>
-      <tr><th scope="row">Lineal</th><td>La información se presenta en secuencia, a medida que el usuario avanza o hace scroll. Muy presente en móviles y redes sociales; necesita una forma de volver a una sección sin deshacer todo el scroll.</td></tr>
+      <tr><th scope="row">Temática o por categorías</th><td>Según las materias o áreas de conocimiento. Se adapta al dominio del producto: en un comercio electrónico, los tipos de producto. P. ej., Mango.</td></tr>
+      <tr><th scope="row">Lineal</th><td>La información se presenta en secuencia, a medida que el usuario avanza o hace scroll. Muy presente en móviles y redes sociales; necesita una forma de volver a una sección sin deshacer todo el scroll. P. ej., Bluesky.</td></tr>
       <tr><th scope="row">Orientada a tareas</th><td>Según el paso de la tarea al que pertenece: reservar un vuelo, comprar un billete, pagar (p. ej., Renfe).</td></tr>
-      <tr><th scope="row">Orientada a la audiencia</th><td>Secciones para cada grupo de usuarios con la información que le interesa. Funciona cuando un tipo de usuario vuelve a menudo para lo mismo.</td></tr>
+      <tr><th scope="row">Orientada a la audiencia</th><td>Secciones para cada grupo de usuarios con la información que le interesa. Funciona cuando un tipo de usuario vuelve a menudo para lo mismo. P. ej., Biblioteca Pública de Nueva York.</td></tr>
       <tr><th scope="row">Metafórica</th><td>Explica el contenido mediante algo que la audiencia reconoce fácilmente. Tiene que entenderla todo el público.</td></tr>
-      <tr><th scope="row">Por empresa</th><td>Sigue la estructura interna de la institución: departamentos o áreas de negocio. <b>Se desaconseja</b>: el usuario no tiene por qué conocer esa estructura.</td></tr>
+      <tr><th scope="row">Por empresa</th><td>Sigue la estructura interna de la institución: departamentos o áreas de negocio. <b>Se desaconseja</b>: el usuario no tiene por qué conocer esa estructura. Solo tiene sentido para un público especializado. P. ej., campus virtual de la Universidad de Málaga.</td></tr>
       <tr><th scope="row">Híbrida</th><td>Combina varios tipos, desde el principio o a medida que se profundiza. Es lo normal: casi nunca hay un tipo puro.</td></tr>
     </tbody>
   </table>
 
   <h3>Una clasificación incorrecta</h3>
-  <p><b>Mezclar varios criterios en un mismo nivel desorienta al usuario.</b> Ejemplo de menú mal planteado: «Alumnos» y «Tutores» (audiencia), «Realizar matrícula» (tarea), «Secretaría» (metafórica) y «Tecnología y web» (temática), todos al mismo nivel.</p>
+  <p><b>Mezclar varios criterios en un mismo nivel desorienta al usuario.</b> Ejemplo de menú mal planteado, con el criterio de cada opción:</p>
+  <ul>
+    <li><b>Audiencia:</b> Tutores, Alumnos, Administradores.</li>
+    <li><b>Tarea:</b> Obtener clave de acceso, Realizar matrícula.</li>
+    <li><b>Metafórica:</b> Secretaría.</li>
+    <li><b>Temática:</b> Tecnología y web, Formación virtual.</li>
+  </ul>
 
   <h3>Card sorting</h3>
-  <p>Técnica fácil y barata para descubrir cómo agrupan las personas la información; detecta los términos confusos. Cada elemento se escribe en una tarjeta, cada participante las agrupa y nombra los grupos, y se comparan los resultados. Si no hay consenso, se renombra el elemento o se incluye en más de una categoría.</p>
+  <p>Técnica fácil y barata para descubrir cómo agrupan las personas la información; detecta los términos confusos. Los participantes agrupan tarjetas con los elementos y se comparan los resultados. Si no hay consenso, se renombra el elemento o se incluye en más de una categoría.</p>
   <ul>
     <li><b>Participantes:</b> representativos de los usuarios, <b>al menos seis</b>, y cada uno <b>por separado</b> para evitar el sesgo del consenso.</li>
     <li><b>Abierto:</b> los participantes ponen nombre a los grupos.</li>
     <li><b>Cerrado:</b> los nombres de los grupos ya vienen dados.</li>
-    <li><b>Herramientas</b> en línea, por ejemplo OptimalSort.</li>
+    <li>Se puede hacer con herramientas en línea.</li>
   </ul>
 </section>
 
@@ -248,16 +255,17 @@
   </dl>
   <figure><img src="img/svg/amplia-profunda.svg" alt="Una estructura simple en estrella frente a una jerarquía de varios niveles." width="760" height="330" loading="lazy"></figure>
   <ul>
-    <li><b>7 ± 2 opciones</b> como límite en un mismo nivel: con más de diez en el menú principal, el usuario se siente abrumado.</li>
+    <li><b>7 ± 2 opciones</b> como límite en un mismo nivel: con más de diez en el menú principal, el usuario se siente abrumado. Demasiadas opciones arriba y poco contenido debajo decepcionan.</li>
     <li><b>3 clics como máximo</b> desde la página de inicio: con más de cuatro o cinco niveles, el usuario se rinde. Si no se puede cumplir, los menús más amplios van en el primer nivel.</li>
     <li>Hay que buscar el equilibrio entre amplitud y profundidad.</li>
     <li><b>Escalabilidad</b> (capacidad de un sistema de crecer de forma eficiente): es más escalable la jerarquía <b>amplia y poco profunda</b>, porque tiene más categorías generales donde incluir contenidos nuevos sin reestructurarlo todo.</li>
   </ul>
   <dl>
     <dt>Jerarquía estricta</dt><dd>Un elemento solo puede pertenecer a una categoría padre.</dd>
-    <dt>Polijerarquía</dt><dd>Un elemento puede colgar de varias categorías padre. Puede haber excepciones, pero demasiadas confunden.</dd>
+    <dt>Polijerarquía</dt><dd>Un elemento puede colgar de varias categorías padre.</dd>
   </dl>
-  <p><b>Cuándo usarla:</b> con mucho contenido, en webs institucionales y corporativas, y para que el usuario sepa siempre en qué nivel está.</p>
+  <p>Las categorías deben ser excluyentes. Puede haber excepciones (polijerarquía), pero demasiadas confunden.</p>
+  <p><b>Cuándo usarla:</b> con mucho contenido (es muy adecuada para grandes volúmenes), en webs institucionales y corporativas, donde importa el orden de acceso, y para que el usuario sepa siempre en qué nivel está.</p>
 
   <h3>Secuencial</h3>
   <p>Marca un <b>camino paso a paso</b> y presupone que hay un orden óptimo de los contenidos. Se usa en <b>tutoriales y procesos de compra</b>. Su rigidez, y la dificultad para adelantar o retroceder, pueden hacer la navegación lenta y tediosa.</p>
@@ -278,7 +286,7 @@
   <figure><img src="img/svg/matricial.svg" alt="Documentos conectados entre sí en red." width="600" height="330" loading="lazy"></figure>
   <ul>
     <li><b>Usos:</b> juegos, proyectos experimentales y medios digitales (p. ej., Wikipedia). No suele ser buena como estructura principal: funciona mejor como complemento de una jerárquica.</li>
-    <li><b>Recomendaciones:</b> agrupar los temas en bloques conectados con lógica; usar <b>pocos enlaces, solo los necesarios</b>, claros y relevantes; ofrecer orientación (menú fijo, buscador o migas de pan) y mantener la coherencia del diseño.</li>
+    <li><b>Recomendaciones:</b> agrupar los temas en bloques conectados con lógica; usar <b>pocos enlaces, solo los necesarios</b>, claros y relevantes; ofrecer orientación (menú fijo, buscador o migas de pan) para no perderse, y mantener la coherencia del diseño y la navegación para crecer sin desorden.</li>
   </ul>
 
   <h3>Modelo de base de datos o catálogo</h3>
@@ -297,7 +305,7 @@
     <dt>Navegación global</dt>
     <dd>Está disponible en <b>todas las pantallas</b>: el logotipo que lleva al inicio, el menú principal, la ayuda, el inicio de sesión… Permite moverse por la estructura de forma <b>no lineal</b>.</dd>
     <dt>Navegación contextual</dt>
-    <dd>Solo aparece en <b>una zona concreta</b> o en la pantalla de un tema. Permite explorar un contenido específico, como durante la instalación de un programa. También son contextuales los menús secundarios y los que aparecen al seleccionar un elemento. El sitemap ayuda a decidir qué se enlaza con navegación global y qué con contextual.</dd>
+    <dd>Solo aparece en <b>una zona concreta</b> o en la pantalla de un tema. Permite explorar un contenido específico, como durante la instalación de un programa. También son contextuales los menús secundarios y los que aparecen al seleccionar un elemento.</dd>
   </dl>
 
   <h3>Jerarquía visual de la navegación</h3>
@@ -309,7 +317,12 @@
 
   <h3>Componentes de navegación principales</h3>
   <p>Herramientas o utilidades · navegación global (menú principal) · migas de pan (breadcrumbs) · navegación contextual o local · enlaces relacionados · fat footer (casi un mapa de navegación).</p>
-  <p><b>Decisiones sobre cada componente:</b> prioridad de uso (cuánto lo usarán), ubicación (en qué pantallas y en qué zona) y patrón (pestañas, megamenú, carrusel, acordeón…).</p>
+  <p><b>Decisiones sobre cada componente:</b></p>
+  <ul>
+    <li><b>Prioridad de uso:</b> ¿cuánto lo usarán? ¿Navegan sobre todo con la navegación local o con los enlaces relacionados?</li>
+    <li><b>Ubicación:</b> ¿en qué pantallas debe estar? ¿Arriba, a la izquierda, a la derecha, abajo?</li>
+    <li><b>Patrón:</b> ¿qué patrón favorece la búsqueda y el descubrimiento: pestañas, megamenú, carrusel, acordeón…?</li>
+  </ul>
 
   <h3>Cómo mantener al usuario orientado</h3>
   <dl>
@@ -335,19 +348,20 @@
 
   <h3>Tipos de etiquetas</h3>
   <dl>
-    <dt>Enlaces contextuales</dt><dd>Hipervínculos dentro del texto; deben ser directos y significativos.</dd>
+    <dt>Enlaces contextuales</dt><dd>Hipervínculos dentro del texto. Las palabras no significan lo mismo para todos y el texto que las rodea puede confundir: deben ser directos y significativos.</dd>
     <dt>De cabecera</dt><dd>Anuncian el contenido de una sección; tipografía y color indican su jerarquía (Inicio, Contacto, Quiénes somos…).</dd>
     <dt>De navegación</dt><dd>Pocas opciones presentes en casi todas las pantallas: exigen diseño y consistencia.</dd>
     <dt>De índice</dt><dd>Una alternativa a la búsqueda libre, como un índice alfabético.</dd>
-    <dt>Iconos</dt><dd>Representan el contenido de forma figurada. No hay un estándar, pero sí convenciones (inicio, correo, búsqueda, ajustes…). Mejor siempre acompañados de texto.</dd>
+    <dt>Iconos</dt><dd>Representan el contenido de forma figurada. No hay un estándar, pero sí convenciones: usuario, idioma, inicio, teléfono, correo, ubicación, búsqueda, información, editar, ajustes, ayuda. Mejor siempre acompañados de texto para asegurar que se entienden.</dd>
   </dl>
 
   <h3>Recomendaciones</h3>
   <ul>
     <li><b>Lenguaje del usuario:</b> que reconozca al momento la función de cada opción y adónde le lleva.</li>
-    <li><b>Sin clickbait:</b> ni demasiado genérico ni un texto que engañe.</li>
+    <li><b>Sin clickbait:</b> ni demasiado genérico ni un texto que engañe: la decepción arruina la experiencia.</li>
     <li><b>Claridad:</b> tantas palabras como hagan falta, concretas y con significado propio.</li>
-    <li><b>Avisos:</b> si hace falta registrarse o se sale de la página, dilo. Los tooltips sobre el destino del enlace son muy útiles.</li>
+    <li><b>Avisos:</b> si hace falta registrarse o se sale de la página, dilo. Si el destino es obvio, no.</li>
+    <li><b>Información emergente:</b> los tooltips sobre el destino del enlace son muy útiles.</li>
   </ul>
   <div class="two">
     <div>
@@ -381,16 +395,21 @@
   <h3>Páginas de navegación</h3>
   <p>Ayudan al usuario a decidir <b>dónde está la información y cómo llegar</b>. Son páginas de paso que deben <b>favorecer su propio abandono</b>: inicio, listas de resultados, tablas de datos, galerías de miniaturas, tarjetas, árboles de navegación, paneles o acordeones.</p>
   <p><b>Qué considerar:</b> cuántos resultados mostrar y cuánto espacio hay; si existe jerarquía y de qué tipo; cómo se ordenan y si el usuario puede cambiar el orden; cómo se busca y si se puede filtrar; qué información u operaciones tiene cada elemento.</p>
-  <p><b>Destacado, búsqueda y lista.</b> Muchas portadas combinan: un <b>elemento destacado</b> (producto, noticia, artículo) para atraer, una <b>caja de búsqueda</b> para quien sabe lo que busca y una <b>lista de elementos o categorías</b> para explorar. Según su prioridad, la portada se centra en el contenido, en una tarea o en el comercio.</p>
+  <p><b>Destacado, búsqueda y lista.</b> Muchas portadas combinan: un <b>elemento destacado</b> (producto, noticia, artículo) para atraer, una <b>caja de búsqueda</b> para quien sabe lo que busca y una <b>lista de elementos o categorías</b> para explorar. Según su prioridad, la portada se centra en el contenido (SheKnows destaca sus artículos), en una tarea (Vueling pone primero la búsqueda, luego un destacado y tarjetas) o en el comercio (MediaMarkt destaca la búsqueda y los filtros).</p>
 
   <dl>
-    <dt>Páginas de consumo</dt><dd>Son el destino: se leen artículos, se ven vídeos, se escucha música (o una ficha de producto). Deben favorecer que la información se vea, se interprete y se procese bien.</dd>
+    <dt>Páginas de consumo</dt><dd>Son el destino: se leen artículos, se ven vídeos, se escucha música. Una ficha de producto (p. ej., MediaMarkt) muestra fotos, precio y botón de compra; debajo, la descripción técnica y productos alternativos para comparar. Deben favorecer que la información se vea, se interprete y se procese bien.</dd>
     <dt>Páginas de interacción</dt><dd>El usuario <b>introduce o manipula datos</b>: escribe, dibuja, edita, borra… Pueden ser muy simples (la portada de Google) o muy complejas.</dd>
     <dt>Páginas mixtas</dt><dd>Combinan varios tipos, pero <b>siempre predomina uno</b>: la función principal. Google Maps combina interacción y consumo; predomina el consumo.</dd>
   </dl>
 
   <h3>Agrupar tareas y cuánto espacio dedicar</h3>
-  <p>Una página puede dedicarse a una tarea principal y agrupar sus subtareas; una tarea muy pequeña se suma a otra página. Para decidirlo: la <b>experiencia del usuario</b> (el experto procesa más; el novato la agradece por partes), la <b>cantidad de información</b> y la <b>dificultad de la tarea</b>.</p>
+  <p>Una página puede dedicarse a una tarea principal y agrupar sus subtareas o tareas relacionadas; una tarea tan pequeña que no merece página propia se suma a otra. Para decidirlo:</p>
+  <dl>
+    <dt>Experiencia del usuario</dt><dd>El experto procesa más información en una página; el novato agradece recibirla por partes.</dd>
+    <dt>Cantidad de información</dt><dd>Demasiado contenido junto supera la capacidad de atención.</dd>
+    <dt>Dificultad de la tarea</dt><dd>Las tareas complejas se dosifican para que no se abandonen a medias.</dd>
+  </dl>
 </section>
 
 <!-- ============ 9 ============ -->
@@ -412,6 +431,7 @@
   <h3>Apartados y resultados</h3>
   <ul>
     <li>Si se puede limitar a apartados, «todos» es la opción por defecto, y el apartado buscado se indica en la cabecera de los resultados.</li>
+    <li>Ampliar la búsqueda a otros apartados no debe costar esfuerzo.</li>
     <li>Si hay demasiados resultados, se sugiere cómo acotar.</li>
     <li>Los resultados van por <b>relevancia</b>: casi nadie pasa de la primera página.</li>
   </ul>
@@ -424,7 +444,7 @@
   <p>Documentos que reflejan el resultado del trabajo: wireframes, wireflows, sitemap, análisis de tareas (task flows), inventario y card sorting. Lo importante es el proceso.</p>
 
   <h3>Wireframe</h3>
-  <p>Esquema visual básico de la estructura, la disposición y la funcionalidad de una pantalla. <b>No incluye colores, tipografías ni imágenes finales</b>; se usa en las primeras fases.</p>
+  <p>Esquema visual básico de la estructura, la disposición y la funcionalidad de una pantalla: dónde irán los textos, los botones y las imágenes, y cómo se interactúa. <b>No incluye colores, tipografías ni imágenes finales</b>; se usa en las primeras fases.</p>
   <p><b>Para qué sirve:</b> <b>planificar</b> la disposición y la jerarquía; <b>comunicar</b> entre diseño, desarrollo, cliente y el resto del equipo; <b>detectar problemas pronto</b>, cuando los cambios son rápidos y baratos; y <b>ahorrar tiempo</b>, iterando la estructura sin discutir aún la estética.</p>
   <dl>
     <dt>Baja fidelidad</dt><dd>Bocetos a mano o con herramientas simples. Solo estructura y flujo; habituales en la lluvia de ideas.</dd>
@@ -436,12 +456,19 @@
   <p>Estructura + interacción + navegación. Combina los wireframes con la lógica de un diagrama de flujo: muestra cómo navega el usuario por varias pantallas hasta completar una tarea. Útil para documentar flujos complejos, como procesos de compra, registros o configuraciones.</p>
   <ul>
     <li><b>Componentes:</b> pantallas (wireframes de baja o media fidelidad), flechas y conectores (dirección del flujo y acción que provoca cada transición) y anotaciones (comportamientos del sistema, microcopy y reglas de negocio).</li>
-    <li><b>Beneficios:</b> claridad para todo el equipo, detección temprana de puntos de fricción y documentación viva.</li>
+    <li><b>Beneficios:</b> claridad para todo el equipo (una visión global fácil de entender para diseño, desarrollo, producto y cliente); detección temprana de puntos de fricción, rutas confusas o errores no previstos; y documentación viva, que se actualiza a medida que evolucionan los requisitos.</li>
   </ul>
 
   <h3>Sitemap</h3>
-  <p>Muestra la estructura de contenidos del producto: la jerarquía y las relaciones de sus pantallas clave. Es una <b>herramienta de planificación</b>. <b>No es una lista de URLs</b> ni está pensado para el usuario, aunque a veces se muestra en el pie de página.</p>
-  <p><b>Beneficios:</b> visión global para el equipo y el cliente; detecta huecos y duplicados; guía la navegación (qué va en el menú principal y qué se enlaza con navegación contextual); planifica el trabajo (cuántas pantallas y plantillas); y facilita que el producto crezca.</p>
+  <p>Muestra la estructura de contenidos del producto: la jerarquía y las relaciones de todos sus nodos clave (páginas o pantallas). Es una <b>herramienta de planificación</b>. <b>No es una lista de URLs</b> ni está pensado para el usuario, aunque a veces se muestra en el pie de página para completar la navegación.</p>
+  <p><b>Beneficios:</b></p>
+  <ul>
+    <li><b>Visión global:</b> todo el equipo y el cliente ven de un vistazo qué pantallas hay y cómo se relacionan.</li>
+    <li><b>Detecta huecos y duplicados:</b> contenidos sin sitio, ramas demasiado profundas o secciones que se repiten.</li>
+    <li><b>Guía la navegación:</b> indica qué debe ir en el menú principal y qué se enlaza con navegación contextual.</li>
+    <li><b>Planifica el trabajo:</b> sirve para estimar cuántas pantallas y plantillas hay que diseñar y desarrollar.</li>
+    <li>Además, facilita que el producto crezca: se ve dónde encaja cada contenido nuevo.</li>
+  </ul>
 </section>
 
 </main>
