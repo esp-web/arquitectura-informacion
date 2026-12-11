@@ -130,5 +130,5 @@ figure img{filter:grayscale(1) contrast(1.05);margin-inline:auto;max-height:340p
   dd{margin:0 0 5px 30%}
   .two{grid-template-columns:1fr 1fr}
   a{text-decoration:none}
-  .credits{break-before:avoid;margin-top:20px;padding-bottom:0;font-size:9pt}
+  .credits{display:none}
 }
